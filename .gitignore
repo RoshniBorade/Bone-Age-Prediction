@@ -1,0 +1,27 @@
+# Datasets
+boneage-training-dataset/
+boneage-test-dataset/
+mini_dataset/images/
+*.csv
+!mini_dataset/*.csv
+
+# Models
+*.pth
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# Results
+training_curve.png
+prediction_analysis.png
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
